@@ -147,12 +147,23 @@ const Profile = () => {
                             </div>
                         </div>
 
-                        <button
-                            onClick={() => setIsEditing(!isEditing)}
-                            className="w-full py-2 rounded-lg bg-gray-800 text-sm font-medium hover:bg-gray-700 transition"
-                        >
-                            {isEditing ? 'Cancel' : 'Edit Profile'}
-                        </button>
+                        <div className="flex gap-2 w-full">
+                            <button
+                                onClick={() => setIsEditing(!isEditing)}
+                                className="flex-1 py-2 rounded-lg bg-gray-800 text-sm font-medium hover:bg-gray-700 transition"
+                            >
+                                {isEditing ? 'Cancel' : 'Edit Profile'}
+                            </button>
+                            <button
+                                onClick={() => {
+                                    localStorage.removeItem('user');
+                                    navigate('/login');
+                                }}
+                                className="px-4 py-2 rounded-lg bg-red-500/10 text-red-500 text-sm font-medium hover:bg-red-500/20 transition border border-red-500/20"
+                            >
+                                Logout
+                            </button>
+                        </div>
                     </div>
 
                     {message && <p className="text-green-500 text-sm text-center mt-4">{message}</p>}

@@ -170,7 +170,7 @@ const Feed = () => {
                 </Link>
             </div>
 
-            <div className="max-w-xl mx-auto pt-6 px-4 md:px-0">
+            <div className="max-w-xl mx-auto pt-20 px-4 md:px-0">
                 {/* Post Creator */}
                 <div className="mb-8 p-4 bg-card-bg rounded-2xl border border-gray-800 shadow-lg">
                     <form onSubmit={handleCreatePost}>
