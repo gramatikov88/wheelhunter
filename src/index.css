@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-wheel-orange: #FF6B00;
+  --color-wheel-blue: #007AFF;
+  --color-dark-bg: #000000;
+  --color-card-bg: #121212;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+
+  --spacing-safe-top: env(safe-area-inset-top);
+  --spacing-safe-bottom: env(safe-area-inset-bottom);
+}
+
+body {
+  @apply bg-dark-bg text-white font-sans antialiased;
+  background-image: radial-gradient(circle at 50% 0%, #1a1a1a 0%, #000000 100%);
+  background-attachment: fixed;
+}
+
+/* Custom Scrollbar for Webkit */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Utilities */
+.pt-safe-top {
+  padding-top: env(safe-area-inset-top);
+}
+
+.pb-safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
